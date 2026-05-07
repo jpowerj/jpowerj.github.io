@@ -1,5 +1,7 @@
 New build (using bun)
 
+Preview: bun run dev
+
 bun run build --outDir "dist_static" && bun run build --base "/~jjacobs3" --outDir "dist_su"
 
 Then push:
