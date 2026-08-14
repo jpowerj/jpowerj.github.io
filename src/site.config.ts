@@ -42,7 +42,7 @@ export const theme: ThemeUserConfig = {
     menu: [
       { title: 'Teaching', link: '/teaching' },
       { title: 'Blog', link: 'https://jjacobs.me/blog/' },
-      { title: 'CV', link: 'https://www.dropbox.com/scl/fi/iccewji2ooyyylfn063bk/Jacobs_CV_2024-09-24.pdf?rlkey=xk5f4xbv76o92fju5cdp7rwed&st=c01g77yp&dl=1' },
+      { title: 'CV', link: 'https://www.dropbox.com/scl/fi/po0yx9s4b7d04g1yulswg/Jacobs_CV_2026-05-14.pdf?rlkey=i4vucaimihkg2cfra8w1cdbg3&dl=1' },
     ]
   },
 
