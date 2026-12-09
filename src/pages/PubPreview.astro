@@ -15,7 +15,7 @@ const {
 <a
   class={cn(
     'group/link w-full flex flex-col transition-all',
-    (url != "") && 'hover:text-primary',
+    'hover:text-primary',
     !detailed && 'sm:flex-row'
   )}
   href={url != "" ? url : null}
@@ -24,7 +24,7 @@ const {
   <li
     class={cn(
       'post-preview group/card flex flex-col relative rounded-2xl border bg-muted transition-colors ease-in-out px-5 py-3',
-      (url != "") && 'hover:bg-background',
+      'hover:bg-background',
       detailed && 'max-sm:px-4 sm:py-3',
       className
     )}
@@ -64,17 +64,17 @@ const {
             {/* desc */}
             <p
               class={cn(
-                'line-clamp-2 pt-1 text-md text-muted-foreground sm:line-clamp-3'
+                'line-clamp-2 pt-1 text-md text-muted-foreground font-semibold sm:line-clamp-3'
               )}
             >
               {description}
             </p>
             <p
               class={cn(
-                'line-clamp-2 pt-0 text-md font-italic text-muted-foreground sm:line-clamp-3'
+                'line-clamp-2 pt-0 text-md text-muted-foreground sm:line-clamp-3'
               )}
+              set:html={venue}
             >
-              {venue}
             </p>
           </>
         )

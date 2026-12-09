@@ -1,0 +1,1 @@
+import{t as e}from"./_virtual_config.CVllW1N-.js";new Intl.DateTimeFormat(e.locale.dateLocale,e.locale.dateOptions);
